@@ -1,0 +1,8 @@
+[abuseipdb]
+api_key = YOUR_ABUSEIPDB_API_KEY
+
+[splunk]
+hec_url = https://localhost:8088/services/collector
+hec_token = YOUR_SPLUNK_HEC_TOKEN
+index = threat_intel_staging
+
